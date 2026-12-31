@@ -19,7 +19,7 @@ namespace ClearlookSdk.Editor
     /// <summary>The Clearlook Android SDK this package was made with (from Maven Central).</summary>
     public static class ClearlookAndroidSdk
     {
-        public const string Dependency = "dev.clearlook:android:0.0.1";
+        public const string Dependency = "dev.clearlook:android:0.0.3";
     }
 
 #if UNITY_ANDROID

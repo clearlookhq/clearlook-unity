@@ -1,7 +1,7 @@
 import Foundation
 
 /// The SDK's version, sent as `ios/<version>` in X-Clearlook-Sdk and `sdk` on every event.
-public let ClearlookSDKVersion = "0.0.2"
+public let ClearlookSDKVersion = "0.0.3"
 
 enum Log {
     static var enabled = false

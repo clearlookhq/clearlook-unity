@@ -2,7 +2,7 @@
 
 Open the right place in your game from a link, find out which link an install came from, and make short links and invites. It replaces Firebase Dynamic Links. No advertising IDs, no device IDs, and no matching on IP address or browser.
 
-Full guide: [clearlook.dev/app-links/unity](https://clearlook.dev/app-links/unity)
+Full guide: [docs.clearlook.dev/app-links/unity](https://docs.clearlook.dev/app-links/unity)
 
 ## Install
 
